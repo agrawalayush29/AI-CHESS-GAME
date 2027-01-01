@@ -1,11 +1,10 @@
 # Chess vs AI
 
-A interactive chess application built with Python, Tkinter, and the `python-chess` library. Play against a Minimax-based AI with configurable difficulty, view move history, and customize settings.
+An interactive chess application built with Python, Tkinter, and the `python-chess` library. Play against a Minimax-based AI with configurable difficulty, view move history, and customize settings.
 
 ## Table of Contents
 
 * [Features](#features)
-* [Demo](#demo)
 * [Installation](#installation)
 * [Usage](#usage)
 * [Configuration](#configuration)
@@ -13,7 +12,6 @@ A interactive chess application built with Python, Tkinter, and the `python-ches
 * [Project Structure](#project-structure)
 * [Dependencies](#dependencies)
 * [Contributing](#contributing)
-* [License](#license)
 
 ## Features
 
@@ -36,17 +34,13 @@ A interactive chess application built with Python, Tkinter, and the `python-ches
   * Resign mid-game.
   * Exit application.
 
-## Demo
-
-*To be added: Screenshots or GIF of gameplay*
-
 ## Installation
 
 1. **Clone this repository:**
 
    ```bash
-   git clone https://github.com/yourusername/chess-vs-ai.git
-   cd chess-vs-ai
+   git clone https://github.com/agrawalayush29/AI-CHESS-GAME.git
+   cd AI-CHESS-GAME
    ```
 2. **Install dependencies:**
 
@@ -61,7 +55,7 @@ A interactive chess application built with Python, Tkinter, and the `python-ches
 Run the main script:
 
 ```bash
-python "CHESS GAME2.py"
+python "CHESS GAME.py"
 ```
 
 * By default, you play White against the AI.
@@ -87,9 +81,8 @@ Open the **Settings** menu in the application to adjust:
 ## Project Structure
 
 ```
-├── "CHESS GAME2.py"    # Main application script
-├── README.md            # This file
-└── assets/              # (Optional) Icons, screenshots
+├── "CHESS GAME.py"     # Main application script
+└── README.md            # This file
 ```
 
 ## Dependencies
@@ -103,7 +96,3 @@ Open the **Settings** menu in the application to adjust:
 2. Create a new branch: `git checkout -b feature/YourFeature`.
 3. Commit your changes and push: `git push origin feature/YourFeature`.
 4. Open a Pull Request.
-
-## License
-
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
